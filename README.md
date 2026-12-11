@@ -40,7 +40,7 @@ Currently looking for a junior Flutter / mobile developer role.
 
 | Project | What it does | Stack |
 |---------|--------------|-------|
-| 🕌 **[Zekr](https://github.com/Mo123elsayed/zekr)** | Azkar app with a categorized catalog, search, favorites, and a reading screen with counters and progress | Flutter, Cubit, SharedPreferences |
+| 🕌 **[Zekr](https://github.com/Mo123elsayed/zekr)** | Azkar app with 15 categories of adhkar, a reading screen with a tap counter and repetition progress, and locally saved favorites | Flutter, Cubit, SharedPreferences |
 | 🎬 **[Movie Browser](https://github.com/Mo123elsayed/movies_app)** | TMDB browsing (Now Playing, Upcoming, Popular, Top Rated), title search, movie details, and a locally saved watchlist | Flutter, Cubit, Dio, REST |
 | ✅ **[ToDo App](https://github.com/Mo123elsayed/ToDo_app)** | Sign-in with email, real-time tasks with color-coded cards, password reset, Arabic/English interface | Flutter, Cubit, Firebase Auth, Firestore |
 | 🌤️ **[Weather Now](https://github.com/Mo123elsayed/weather_now)** | City search, current conditions, hourly and daily forecasts, weather-aware visuals | Flutter, Cubit, Dio, REST |
